@@ -1,8 +1,0 @@
-# Домены для туннеля (Telegram, Gemini). Остальное — напрямую через zapret
-gemini.google.com
-aistudio.google.com
-generativelanguage.googleapis.com
-web.telegram.org
-telegram.org
-t.me
-core.telegram.org
