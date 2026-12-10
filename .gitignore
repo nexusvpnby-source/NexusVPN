@@ -1,0 +1,15 @@
+settings.json
+settings_seed.json
+embedded_token.py
+nexus_log.txt
+*.exe
+*.dll
+*.db
+*.log
+configs/
+temp/
+build/
+dist/
+build_release/
+__pycache__/
+.env

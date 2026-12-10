@@ -1,0 +1,27 @@
+# Never leave this file empty
+# Telegram
+telegram.org
+core.telegram.org
+web.telegram.org
+t.me
+telegram.me
+telesco.pe
+cdn-telegram.org
+telegra.ph
+# OpenAI / ChatGPT
+chatgpt.com
+chat.com
+chatgpt.site
+openai.com
+openai.org
+oaistatic.com
+oaistatsig.com
+oaiusercontent.com
+sora.com
+crixet.com
+# Gemini / Google AI
+gemini.google.com
+aistudio.google.com
+generativelanguage.googleapis.com
+bard.google.com
+ai.google.dev
